@@ -15,11 +15,11 @@
   "author": "Víctor Martín Aller",
   "license": "MIT",
   "devDependencies": {
-    "@percy/cli": "^1.32.12",
+    "@percy/cli": "^1.33.1",
     "@percy/playwright": "^1.0.8",
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.6",
-    "allure-commandline": "^2.46.1",
-    "allure-playwright": "^3.14.0"
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.15.0"
   }
 }
